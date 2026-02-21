@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>ExamFlow Dashboard</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #f9fafb;
+  color: #111827;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 30px;
+  background: white;
+  border-bottom: 1px solid #ddd;
+}
+
+.logo {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.nav-link {
+  color: #6b7280;
+}
+
+/* Header */
+.header {
+  padding: 30px;
+}
+
+.header h1 {
+  font-size: 40px;
+}
+
+.header p {
+  color: #6b7280;
+  margin-top: 10px;
+}
+
+/* Cards */
+.cards {
+  padding: 20px;
+}
+
+.card {
+  background: #f3f4f6;
+  border-radius: 20px;
+  padding: 25px;
+  margin-bottom: 25px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.top {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 15px;
+}
+
+.tag {
+  background: #e5e7eb;
+  padding: 5px 12px;
+  border-radius: 15px;
+  font-size: 14px;
+}
+
+.level {
+  padding: 5px 12px;
+  border-radius: 15px;
+  font-size: 14px;
+}
+
+.easy {
+  background: #d1fae5;
+  color: #065f46;
+}
+
+.medium {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.hard {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+.card h2 {
+  margin: 10px 0;
+}
+
+.card p {
+  color: #6b7280;
+  margin-bottom: 15px;
+}
+
+.info {
+  display: flex;
+  gap: 20px;
+  color: #6b7280;
+  margin-bottom: 20px;
+}
+
+.btn {
+  width: 100%;
+  padding: 15px;
+  border: none;
+  border-radius: 12px;
+  background: #1f4a78;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+</style>
+
+</head>
+<body>
+
+<!-- Navbar -->
+<header class="navbar">
+  <div class="logo">🎓 ExamFlow</div>
+  <div class="nav-link">📖 Exams</div>
+</header>
+
+<!-- Header -->
+<section class="header">
+  <h1>Available Exams</h1>
+  <p>Choose an exam to test your knowledge</p>
+</section>
+
+<!-- Cards -->
+<section class="cards">
+
+  <!-- JavaScript -->
+  <div class="card">
+    <div class="top">
+      <span class="tag">Programming</span>
+      <span class="level easy">Easy</span>
+    </div>
+
+    <h2>JavaScript Fundamentals</h2>
+
+    <p>
+      Test your understanding of JavaScript basics including variables, 
+      functions, and control flow.
+    </p>
+
+    <div class="info">
+      <span>⏱ 15 min</span>
+      <span>📄 5 questions</span>
+      <span>📊 MCQ</span>
+    </div>
+
+    <button class="btn" data-link="https://www.w3schools.com/js/js_quiz.asp">
+      Start Exam
+    </button>
+  </div>
+
+  <!-- React -->
+  <div class="card">
+    <div class="top">
+      <span class="tag">Frontend</span>
+      <span class="level medium">Medium</span>
+    </div>
+
+    <h2>React.js Essentials</h2>
+
+    <p>
+      Evaluate your knowledge of React components, hooks, 
+      and state management.
+    </p>
+
+    <div class="info">
+      <span>⏱ 20 min</span>
+      <span>📄 5 questions</span>
+      <span>📊 MCQ</span>
+    </div>
+
+    <button class="btn" data-link="https://www.w3schools.com/react/react_quiz.asp">
+      Start Exam
+    </button>
+  </div>
+
+  <!-- Python -->
+  <div class="card">
+    <div class="top">
+      <span class="tag">Programming</span>
+      <span class="level hard">Hard</span>
+    </div>
+
+    <h2>Python Advanced Concepts</h2>
+
+    <p>
+      Challenge yourself with advanced Python topics like decorators, 
+      generators, and OOP.
+    </p>
+
+    <div class="info">
+      <span>⏱ 25 min</span>
+      <span>📄 5 questions</span>
+      <span>📊 MCQ</span>
+    </div>
+
+    <button class="btn" data-link="https://www.w3schools.com/python/python_quiz.asp">
+      Start Exam
+    </button>
+  </div>
+
+</section>
+
+<!-- JS -->
+<script>
+document.querySelectorAll(".btn").forEach(btn => {
+  btn.addEventListener("click", () => {
+    const link = btn.getAttribute("data-link");
+    window.open(link, "_blank");
+  });
+});
+</script>
+
+</body>
+</html>

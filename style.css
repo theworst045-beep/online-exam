@@ -1,0 +1,104 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #f9fafb;
+  color: #111827;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 30px;
+  background: white;
+  border-bottom: 1px solid #ddd;
+}
+
+.logo {
+  font-weight: bold;
+  font-size: 20px;
+}
+
+.nav-link {
+  color: #6b7280;
+}
+
+/* Hero */
+.hero {
+  text-align: center;
+  padding: 50px 20px;
+}
+
+.badge {
+  background: #d1fae5;
+  color: #065f46;
+  padding: 8px 15px;
+  border-radius: 20px;
+  font-size: 14px;
+}
+
+.hero h1 {
+  font-size: 40px;
+  margin: 20px 0;
+}
+
+.hero h1 span {
+  color: #2563eb;
+}
+
+.hero p {
+  color: #6b7280;
+  max-width: 600px;
+  margin: auto;
+}
+
+.btn {
+  margin-top: 20px;
+  padding: 12px 25px;
+  background: #1f3b73;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.hero-image img {
+  margin-top: 30px;
+  width: 80%;
+  border-radius: 15px;
+}
+
+/* Why Section */
+.why {
+  padding: 50px 20px;
+  text-align: center;
+}
+
+.why h2 {
+  margin-bottom: 30px;
+}
+
+.card {
+  background: #f3f4f6;
+  margin: 20px auto;
+  padding: 30px;
+  border-radius: 15px;
+  max-width: 500px;
+  font-size: 18px;
+}
+
+.card h3 {
+  margin: 10px 0;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 20px;
+  color: #6b7280;
+}
